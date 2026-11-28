@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 要求：浏览器标签栏标题必须是「学号姓名」，标签栏标题已填入：202612435宋海康 -->
+<title>202612435宋海康</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --c1:#6a5cff; --c2:#9d4edd; --ink:#2b2d42; --muted:#7b7f9e; }
+    body {
+        font-family: "Microsoft YaHei","PingFang SC",sans-serif;
+        background: linear-gradient(135deg,#667eea 0%,#764ba2 50%,#f067a4 100%);
+        min-height:100vh; color:var(--ink);
+    }
+    /* 标题区 */
+    header.site-head { text-align:center; color:#fff; padding:40px 16px 10px; }
+    header.site-head h1 { font-size:30px; letter-spacing:2px; text-shadow:0 2px 8px rgba(0,0,0,.25); }
+    header.site-head p  { margin-top:8px; font-size:14px; opacity:.9; }
+    /* 导航区 */
+    nav.site-nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; padding:16px; }
+    nav.site-nav a {
+        color:#fff; text-decoration:none; font-size:14px; font-weight:600;
+        background:rgba(255,255,255,.18); padding:9px 18px; border-radius:999px;
+        transition:background .2s, transform .2s;
+    }
+    nav.site-nav a:hover { background:rgba(255,255,255,.38); transform:translateY(-2px); }
+    /* 内容区 */
+    main { max-width:760px; margin:0 auto; padding:10px 16px 40px; display:flex; flex-direction:column; gap:22px; }
+    .card {
+        background:rgba(255,255,255,.95); border-radius:22px; padding:28px 26px;
+        box-shadow:0 18px 50px rgba(40,20,80,.28);
+    }
+    .card h2 { font-size:20px; color:var(--c1); margin-bottom:14px; border-left:5px solid var(--c2); padding-left:10px; }
+    .avatar-wrap { width:120px; height:120px; margin:-70px auto 10px; }
+    .avatar-wrap img { width:120px; height:120px; border-radius:50%; border:4px solid #fff; object-fit:cover; display:block; }
+    .name-line { text-align:center; margin-bottom:6px; }
+    .name-line strong { font-size:24px; }
+    .name-line span { color:var(--c1); font-weight:600; }
+    .bio { color:var(--muted); line-height:1.9; text-align:center; margin-bottom:14px; }
+    ul.contact { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    ul.contact li { background:#f7f8fc; border:1px solid #eceef6; border-radius:12px; padding:11px 14px; font-size:14px; }
+    /* 表单 */
+    form.guestbook { display:flex; flex-direction:column; gap:12px; }
+    form.guestbook label { font-size:13px; color:var(--muted); }
+    form.guestbook input, form.guestbook textarea {
+        padding:10px 12px; border:1px solid #d8dcf0; border-radius:10px; font-size:14px; font-family:inherit;
+    }
+    form.guestbook button {
+        align-self:flex-start; padding:11px 26px; border:none; border-radius:10px; cursor:pointer;
+        background:linear-gradient(135deg,var(--c1),var(--c2)); color:#fff; font-size:15px; font-weight:600;
+    }
+    /* PDF 下载 */
+    .dl-btn {
+        display:inline-block; padding:12px 24px; border-radius:12px; text-decoration:none;
+        background:linear-gradient(135deg,#ff9a56,#ff6a88); color:#fff; font-size:15px;
+    }
+    /* 页脚区 */
+    footer.site-foot { text-align:center; color:#fff; padding:26px 16px 40px; font-size:13px; opacity:.92; }
+</style>
+</head>
+<body>
+    <!-- 标题区 -->
+    <header class="site-head">
+        <h1>寻迹四方 · 美丽益阳</h1>
+        <!-- 要求：显示小组名称及所属专业班级，请把【】内容替换成真实信息 -->
+        <p>小组名称：寻迹四方　|　专业班级：材料类2601班</p>
+    </header>
+
+    <!-- 导航区 -->
+    <nav class="site-nav">
+        <a href="https://polite-chebakia-81c4c7.netlify.app" target="_blank">← 返回小组主页</a>
+        <a href="hometown.html">家乡枢纽</a>
+        <a href="city.html">城市概况</a>
+        <a href="culture.html">人文底蕴</a>
+        <a href="product.html">物产风光</a>
+        <a href="dialect.html">家乡话</a>
+    </nav>
+
+    <!-- 内容区 -->
+    <main>
+        <!-- 个人名片 + 段落 + 列表 + 图片 + 超链接 -->
+        <section class="card">
+            <div class="avatar-wrap"><img class="avatar" src="../image/avatar.jpg" alt="头像"></div>
+            <div class="name-line"><strong>宋海康</strong> · <span>前端学习者 · Coffee Lover</span></div>
+            <p class="bio">你好，欢迎来到我的主页。目前正在学习 HTML 和 CSS，喜欢折腾各种有意思的东西。</p>
+            <ul class="contact">
+                <li>邮箱：18417231014@163.com</li>
+                <li>微信：405448469SHK</li>
+                <li>QQ：405448469</li>
+            </ul>
+        </section>
+
+        <!-- 个人综合设计报告 PDF 下载（要求：放在 document/ 下，学号姓名.pdf） -->
+        <section class="card">
+            <h2>个人综合设计报告下载</h2>
+            <p class="bio" style="text-align:left">点击下方按钮下载我的设计报告（学号姓名.pdf）。</p>
+            <!-- 把你的报告 PDF 放进 document/ 文件夹，文件名务必与 href 一致 -->
+            <a class="dl-btn" href="../document/202612435宋海康.pdf" download>📄 下载报告（PDF）</a>
+        </section>
+
+        <!-- 表单（要求：网页必须包含表单） -->
+        <section class="card">
+            <h2>访客留言</h2>
+            <form class="guestbook" action="mailto:18417231014@163.com" method="post" enctype="text/plain">
+                <label>您的称呼
+                    <input type="text" name="name" placeholder="请输入姓名/昵称">
+                </label>
+                <label>您的邮箱
+                    <input type="email" name="email" placeholder="example@mail.com">
+                </label>
+                <label>留言内容
+                    <textarea name="message" rows="4" placeholder="对本网站的建议…"></textarea>
+                </label>
+                <button type="submit">提交留言</button>
+            </form>
+        </section>
+        <section class="card">
+            <h2>制作人信息</h2>
+            <div class="maker" style="margin:6px 0 0;text-align:center;">
+                <div style="font-size:15px;font-weight:bold;color:#0f9b8e;letter-spacing:2px;margin-bottom:10px;">制作人信息</div>
+                <table border="1" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin:0 auto;">
+                    <tr><th style="padding:8px 22px;border:1px solid #9db8ab;font-size:15px;text-align:center;background:#e8f3ec;color:#2f6b4f;font-weight:bold;">学号</th><td style="padding:8px 22px;border:1px solid #9db8ab;font-size:15px;text-align:center;background:#ffffff;color:#333333;">202612435</td></tr>
+                    <tr><th style="padding:8px 22px;border:1px solid #9db8ab;font-size:15px;text-align:center;background:#e8f3ec;color:#2f6b4f;font-weight:bold;">姓名</th><td style="padding:8px 22px;border:1px solid #9db8ab;font-size:15px;text-align:center;background:#ffffff;color:#333333;">宋海康</td></tr>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 页脚区 -->
+    <footer class="site-foot">
+        <p>寻迹四方小组 · 大学计算机基础综合设计作品</p>
+        <p>MADE WITH COFFEE AND CODE</p>
+    </footer>
+</body>
+</html>
