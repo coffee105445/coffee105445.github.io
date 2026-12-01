@@ -1,0 +1,228 @@
+/* ========================================
+   common.css - 公共基础样式
+   适用于所有页面
+   ======================================== */
+
+/* CSS 重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 全局基础 */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Microsoft YaHei", "PingFang SC", "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+    color: #2b2d42;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 页面入场动画 */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-30px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+    from { opacity: 0; transform: translateX(30px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* 通用卡片样式 */
+.card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 28px;
+    padding: 40px 32px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+    animation: fadeUp 0.8s ease;
+}
+
+/* 高亮文字 */
+.hl {
+    font-weight: bold;
+}
+
+/* 返回按钮 */
+.back {
+    display: inline-block;
+    padding: 12px 32px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 14px;
+    font-size: 15px;
+    letter-spacing: 1px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.back::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.4s ease, height 0.4s ease;
+}
+
+.back:hover::after {
+    width: 200px;
+    height: 200px;
+}
+
+.back:hover {
+    transform: translateY(-3px);
+}
+
+.back:active {
+    transform: translateY(-1px);
+}
+
+/* 页脚区域 */
+.footer {
+    text-align: center;
+    margin-top: 28px;
+}
+
+/* 制作人信息表格 */
+.maker {
+    margin: 26px 0 0;
+    text-align: center;
+}
+
+.maker .maker-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #0f9b8e;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.maker table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.maker th {
+    padding: 10px 24px;
+    border: 1px solid #9db8ab;
+    font-size: 15px;
+    text-align: center;
+    background: linear-gradient(135deg, #e8f3ec, #d4edda);
+    color: #2f6b4f;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.maker td {
+    padding: 10px 24px;
+    border: 1px solid #9db8ab;
+    font-size: 15px;
+    text-align: center;
+    background: #ffffff;
+    color: #333333;
+}
+
+.maker tr:hover th {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+}
+
+.maker tr:hover td {
+    background: #f8fff9;
+}
+
+/* 响应式基础 */
+@media (max-width: 768px) {
+    .card {
+        border-radius: 20px;
+        padding: 28px 20px;
+    }
+    
+    .back {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    .card {
+        padding: 24px 16px;
+        border-radius: 16px;
+    }
+}
+
+/* 打印样式 */
+@media print {
+    body {
+        background: #fff !important;
+    }
+    .card {
+        box-shadow: none;
+        border: 1px solid #eee;
+    }
+    .back {
+        display: none;
+    }
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(106, 92, 255, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(106, 92, 255, 0.5);
+}
+
+/* 选中文字样式 */
+::selection {
+    background: rgba(106, 92, 255, 0.2);
+    color: inherit;
+}

@@ -1,0 +1,241 @@
+/* ===== 基础重置 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "微软雅黑", sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #a855f7 50%, #ec4899 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #1f2937;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* ===== 头部 ===== */
+.header {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 16px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 34px;
+    color: #4c1d95;
+    letter-spacing: 2px;
+}
+
+.header .subtitle {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #6b7280;
+}
+
+/* ===== 导航 ===== */
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.nav a {
+    text-decoration: none;
+    color: #4c1d95;
+    font-size: 15px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    background: #f3e8ff;
+    transition: all 0.25s ease;
+}
+
+.nav a:hover {
+    background: #7c3aed;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* ===== 个人信息卡片 ===== */
+.profile-card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 25px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #a855f7;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+}
+
+.profile-info h2 {
+    font-size: 24px;
+    color: #4c1d95;
+    margin-bottom: 12px;
+}
+
+.profile-info p {
+    font-size: 15px;
+    color: #4b5563;
+    margin-bottom: 14px;
+}
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    font-size: 14px;
+    color: #374151;
+    padding: 4px 0;
+    border-bottom: 1px dashed #e5e7eb;
+}
+
+/* ===== 通用区块 ===== */
+.report,
+.guestbook,
+.maker {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 16px;
+    padding: 26px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.report h3,
+.guestbook h3,
+.maker h3 {
+    font-size: 20px;
+    color: #4c1d95;
+    margin-bottom: 14px;
+    padding-left: 12px;
+    border-left: 4px solid #a855f7;
+}
+
+/* ===== 下载按钮 ===== */
+.download-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 26px;
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 15px;
+    transition: all 0.25s ease;
+}
+
+.download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.45);
+}
+
+/* ===== 留言表单 ===== */
+.guestbook label {
+    display: block;
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 14px;
+}
+
+.guestbook input[type="text"],
+.guestbook input[type="email"],
+.guestbook textarea {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.guestbook input:focus,
+.guestbook textarea:focus {
+    border-color: #a855f7;
+}
+
+.guestbook button {
+    padding: 10px 30px;
+    background: #7c3aed;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.25s;
+}
+
+.guestbook button:hover {
+    background: #6d28d9;
+}
+
+/* ===== 制作人表格 ===== */
+.maker table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+.maker th,
+.maker td {
+    border: 1px solid #e5e7eb;
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+}
+
+.maker th {
+    background: #f3e8ff;
+    color: #4c1d95;
+}
+
+.maker td:first-child {
+    width: 30%;
+    background: #faf5ff;
+    color: #6b7280;
+}
+
+/* ===== 页脚 ===== */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    font-size: 14px;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== 小屏适配 ===== */
+@media (max-width: 600px) {
+    .header h1 { font-size: 26px; }
+    .profile-card { flex-direction: column; text-align: center; }
+    .contact-list li { border-bottom: none; }
+}

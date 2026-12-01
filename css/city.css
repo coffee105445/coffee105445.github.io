@@ -1,0 +1,59 @@
+/* city.css - 城市概况 */
+body {
+    background: url('../image/yiyang-map.jpg') no-repeat right center fixed;
+    background-size: 70%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 20px;
+}
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(240,247,244,0.55), rgba(255,255,255,0.1));
+    pointer-events: none;
+}
+.card {
+    background: rgba(255,255,255,.75);
+    width: 100%;
+    max-width: 460px;
+    backdrop-filter: blur(2px);
+    position: relative;
+    z-index: 1;
+}
+h1 {
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 3px;
+    background: linear-gradient(135deg, #0f9b8e, #2dd4a7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 26px;
+}
+.item {
+    background: rgba(255,255,255,.6);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    border-left: 4px solid #2dd4a7;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-left-width 0.3s ease;
+}
+.item:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 24px rgba(15,155,142,.15);
+    border-left-width: 8px;
+}
+.item h2 { font-size: 15px; color: #0f9b8e; margin-bottom: 8px; }
+.item p { font-size: 14px; line-height: 1.9; color: #5a5f7a; }
+.hl { color: #0f9b8e; }
+.back {
+    background: linear-gradient(135deg, #6a5cff, #9d4edd);
+}
+.back:hover { box-shadow: 0 8px 20px rgba(106,92,255,.35); }
+@media (max-width: 768px) {
+    body { background-attachment: scroll; }
+    body::before { display: none; }
+}

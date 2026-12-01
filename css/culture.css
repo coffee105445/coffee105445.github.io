@@ -1,0 +1,43 @@
+/* culture.css - 人文底蕴 */
+body {
+    background: linear-gradient(135deg, #6a5cff, #9d4edd);
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+}
+.card {
+    width: 100%;
+    max-width: 460px;
+}
+h1 {
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 3px;
+    background: linear-gradient(135deg, #6a5cff, #9d4edd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 26px;
+}
+.item {
+    background: #f8f7ff;
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    border-left: 4px solid #9d4edd;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(157,78,221,.2);
+}
+.item h2 { font-size: 15px; color: #6a5cff; margin-bottom: 8px; }
+.item p { font-size: 14px; line-height: 1.9; color: #5a5f7a; }
+.hl { color: #6a5cff; }
+.back {
+    background: linear-gradient(135deg, #0f9b8e, #2dd4a7);
+}
+.back:hover { box-shadow: 0 8px 20px rgba(15,155,142,.35); }
